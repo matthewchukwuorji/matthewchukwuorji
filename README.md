@@ -1,85 +1,172 @@
 # Matthew Chidiebere Chukwuorji
 
-**Information Technology | Systems Administration, Cloud & Cybersecurity | Helping Organizations Build Secure and Reliable IT Environments**
+### Build reliable systems. Resolve technical issues. Protect access.
 
-Cybersecurity professional with hands-on experience in security monitoring, incident response, cloud security, and IT support. My background combines SOC operations with system administration and user support, enabling me to contribute to both security operations and IT stability.
+I work across IT support, Windows administration, identity and access
+management, cloud infrastructure, and security operations.
 
-I focus on detecting threats, analyzing security events, investigating incidents, and maintaining secure IT and cloud environments.
+I build practical environments, troubleshoot configuration and access
+issues, validate solutions, and document the work so others can understand
+and repeat it.
 
----
-
-## Professional Summary
-
-Experienced in SOC operations, cloud security, and IT support with a strong focus on monitoring, incident handling, and system troubleshooting. I apply security best practices across on-premise and cloud environments, guided by confidentiality, integrity, and availability (CIA) principles.
-
----
-
-## Core Skills
-
-### Security & SOC
-- Security monitoring and alert triage (SIEM)
-- Threat detection and incident response
-- Log analysis and security investigation
-- Vulnerability assessment and basic threat hunting
-- Network security monitoring (IDS/IPS)
-
-### Cloud Security (AWS)
-- AWS Identity and Access Management (IAM)
-- AWS shared responsibility model
-- Cloud security fundamentals and access control
-- Basic cloud logging and monitoring concepts
-
-### IT Support & Systems
-- Windows and Linux system troubleshooting
-- User and access management
-- System administration and maintenance
-- Ticketing systems and technical support
-
-### Networking
-- TCP/IP fundamentals
-- Firewall configuration and security rules
-- Network scanning and enumeration
+My current focus includes Windows Server, Active Directory, Group Policy,
+Microsoft 365, endpoint management, AWS, networking, and Python.
 
 ---
 
-## Tools & Technologies
+## Core Capabilities
 
-- Wazuh, ELK Stack, SIEM environments  
-- Wireshark, Nmap  
-- Metasploit, OpenVAS  
-- Burp Suite  
-- AWS (IAM, Cloud basics)  
-- VMware & VirtualBox  
+### Systems Administration
+
+- Deploy and configure Windows Server environments
+- Create and manage Active Directory users, groups, and organizational units
+- Apply Group Policy to users and computers
+- Configure shared folders and role-based permissions
+- Join Windows clients to domains and verify policy deployment
+- Diagnose authentication, DNS, access, and policy issues
+
+### IT Support
+
+- Investigate account, application, connectivity, and permission problems
+- Provision users and manage passwords and access
+- Document incidents, service requests, findings, and resolutions
+- Guide users through technical processes in clear language
+- Escalate unresolved issues with accurate troubleshooting evidence
+- Confirm system functionality before closing an issue
+
+### Cloud and Identity
+
+- Configure AWS IAM users, groups, roles, and permissions
+- Apply least-privilege access controls
+- Deploy applications using Amazon EC2 and Amazon RDS
+- Configure security groups and application-to-database connectivity
+- Review cloud access, authentication, and security requirements
+
+### Security Operations
+
+- Analyze alerts, logs, network traffic, and suspicious activity
+- Assess vulnerabilities in authorized lab environments
+- Investigate identity, endpoint, cloud, and network events
+- Map adversary behavior to MITRE ATT&CK
+- Document findings, risks, evidence, and remediation actions
 
 ---
 
-## Soft Skills
+## Selected Technologies
 
-- Analytical thinking and problem-solving  
-- Clear written and verbal communication  
-- Documentation and reporting  
-- Attention to detail  
-- Team collaboration  
-- Strong ethical and security mindset
-- Troubleshooting 
+| Area | Technologies |
+|---|---|
+| **Systems** | Windows Server 2025, Windows 11, Linux |
+| **Administration** | Active Directory, Group Policy, DNS, NTFS and share permissions |
+| **Microsoft Cloud** | Microsoft 365, Microsoft Entra ID, Microsoft Intune |
+| **AWS** | Amazon EC2, Amazon RDS, AWS IAM, Security Groups |
+| **Networking** | TCP/IP, DNS, DHCP, HTTP/HTTPS, SSH, Wireshark |
+| **Security** | Microsoft Sentinel, Nmap, OpenVAS, Cowrie, OpenCTI, MITRE ATT&CK |
+| **Development** | Python, REST APIs, JSON, Git, GitHub |
+
+---
+
+## Technical Portfolio
+
+My portfolio documents practical work in system administration, cloud
+deployment, IT troubleshooting, security analysis, and application
+development.
+
+### [Explore My Project Portfolio](https://github.com/matthewchukwuorji/Cybersecurity-Projects)
+
+Current work includes:
+
+- Building and testing a Windows Server 2025 domain environment
+- Managing users, security groups, Group Policy, and shared-folder access
+- Deploying PrestaShop with Amazon EC2 and Amazon RDS
+- Assessing vulnerabilities in an isolated security lab
+- Investigating SSH activity with Cowrie and Wireshark
+- Conducting threat-intelligence analysis with OpenCTI and MITRE ATT&CK
+- Building a Python appointment scheduler that performs API-based CRUD operations
+
+Each project focuses on the requirement, implementation, troubleshooting,
+validation, evidence, and lessons learned.
+
+---
+
+## Practical Strengths
+
+### Troubleshoot from evidence
+
+Reproduce the issue, review the configuration, isolate the cause, apply the
+fix, and verify the outcome.
+
+### Communicate the next action
+
+Translate technical findings into direct instructions for users, classmates,
+and team members.
+
+### Document for reuse
+
+Record configurations, screenshots, findings, and resolutions so the work
+can be reviewed and repeated.
+
+### Coordinate delivery
+
+Track assigned work, follow up on team contributions, and maintain clear
+submission standards.
+
+### Protect access
+
+Apply role-based permissions, least privilege, secure authentication, and
+controlled access to systems and information.
+
+---
+
+## Experience Highlights
+
+- Configured AWS IAM identities, roles, permissions, and access controls
+  during cloud and security training
+- Monitored security events, analyzed logs, triaged alerts, and documented
+  investigations during a SOC internship
+- Built a Windows Server 2025 Active Directory environment with users,
+  groups, Group Policy, DNS, shared folders, and a Windows client
+- Maintained confidential digital records and supported administrative
+  requests as a volunteer Ward Clerk
+- Coordinated team contributions, reviewed individual reports, and completed
+  reconnaissance work as an assistant team lead
 
 ---
 
 ## Certifications
 
-- EC-Council Certified Cybersecurity Technician (C|CT)  
-- Google Cybersecurity Professional Certificate  
-- Certified Network Security Practitioner (The SecOps Group)  
-- Google IT Support Professional Certificate  
-- Microsoft Certified: Security Operations Analyst Associate (SC-200)
+- **Microsoft Certified: Security Operations Analyst Associate**
+- **EC-Council Certified Cybersecurity Technician**
+- **Google IT Support Professional Certificate**
 
 ---
 
-## Featured Projects
+## Education
 
-- https://github.com/matthewchukwuorji/Cybersecurity-Projects.git
+**Bachelor of Science in Information Technology**  
+System Administration emphasis, Ensign College
+
+Current areas of study include cloud server administration, Windows systems,
+networking, endpoint management, programming, and technical troubleshooting.
+
 ---
 
-## Contact
+## Current Direction
 
-- **LinkedIn:** www.linkedin.com/in/matthew-chukwuorji
+I am developing toward roles in:
+
+- IT Support
+- Systems Administration
+- Microsoft 365 and Endpoint Support
+- Cloud Support
+- Technical Operations
+- Security-focused Infrastructure Support
+
+---
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/matthew-chukwuorji)
+- [GitHub](https://github.com/matthewchukwuorji)
+
+### Configure carefully. Troubleshoot methodically. Document clearly.
