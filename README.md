@@ -1,8 +1,6 @@
-<p align="center">
-  <img src="./github-profile-banner.png"
-       alt="Matthew Chidiebere Chukwuorji - IT Support, Systems Administration, Cloud, and Cybersecurity"
-       width="80%">
-</p>
+# Matthew Chidiebere Chukwuorji
+
+### Build reliable systems. Resolve technical issues. Protect access.
 
 I build, support, automate, and secure IT environments across on-premises
 and cloud infrastructure.
