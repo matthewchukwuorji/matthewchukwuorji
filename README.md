@@ -1,3 +1,5 @@
+![Matthew Chidiebere Chukwuorji GitHub Banner](./assets/github-banner.png)
+
 # Matthew Chidiebere Chukwuorji
 
 ### Build reliable systems. Resolve technical issues. Protect access.
