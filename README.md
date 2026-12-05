@@ -2,15 +2,16 @@
 
 ### Build reliable systems. Resolve technical issues. Protect access.
 
-I work across IT support, Windows administration, identity and access
-management, cloud infrastructure, and security operations.
+I build, support, automate, and secure IT environments across on-premises
+and cloud infrastructure.
 
-I build practical environments, troubleshoot configuration and access
-issues, validate solutions, and document the work so others can understand
-and repeat it.
+My work spans hardware and software support, systems and network
+administration, cloud deployment, programming, access control, and
+cybersecurity. I diagnose technical issues, implement practical solutions,
+validate results, and document repeatable processes.
 
-My current focus includes Windows Server, Active Directory, Group Policy,
-AWS, networking, security operations, and Python.
+I am developing toward systems administration, cloud support, technical
+operations, and security-focused infrastructure roles.
 
 ---
 
