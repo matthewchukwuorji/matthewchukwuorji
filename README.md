@@ -17,39 +17,49 @@ operations, and security-focused infrastructure roles.
 
 ## Core Capabilities
 
-### Systems Administration
+### IT Support and Infrastructure
 
-- Deploy and configure Windows Server environments
-- Create and manage Active Directory users, groups, and organizational units
-- Apply Group Policy to users and computers
-- Configure shared folders and role-based permissions
-- Join Windows clients to domains and verify policy deployment
-- Diagnose authentication, DNS, access, and policy issues
+- Diagnose hardware, operating system, application, account, and connectivity issues
+- Configure Windows, Windows Server, and Linux environments
+- Manage users, groups, permissions, shared resources, and access controls
+- Support DNS, DHCP, TCP/IP, HTTP/HTTPS, and SSH services
+- Build and test virtual environments with VMware and VirtualBox
+- Validate system functionality and document repeatable resolutions
 
-### IT Support
+### Systems and Network Administration
 
-- Investigate account, application, connectivity, and permission problems
-- Provision users and manage passwords and access
-- Document incidents, service requests, findings, and resolutions
-- Guide users through technical processes in clear language
-- Escalate unresolved issues with accurate troubleshooting evidence
-- Confirm system functionality before closing an issue
+- Deploy servers, join clients to domains, and manage centralized resources
+- Organize Active Directory users, groups, computers, and organizational units
+- Apply Group Policy to control user and computer configurations
+- Configure NTFS and share permissions using role-based access
+- Diagnose authentication, name resolution, policy, and network failures
+- Analyze network traffic and service communication with Wireshark
 
-### Cloud and Identity
+### Cloud Infrastructure
 
-- Configure AWS IAM users, groups, roles, and permissions
-- Apply least-privilege access controls
-- Deploy applications using Amazon EC2 and Amazon RDS
-- Configure security groups and application-to-database connectivity
-- Review cloud access, authentication, and security requirements
+- Deploy applications and server workloads using Amazon EC2
+- Configure Amazon RDS databases and application connectivity
+- Manage AWS IAM identities, roles, permissions, and access policies
+- Restrict network traffic with security groups
+- Apply least-privilege and shared-responsibility principles
+- Troubleshoot cloud access, database, and service communication issues
 
-### Security Operations
+### Programming and Automation
 
-- Analyze alerts, logs, network traffic, and suspicious activity
-- Assess vulnerabilities in authorized lab environments
-- Investigate identity, endpoint, cloud, and network events
-- Map adversary behavior to MITRE ATT&CK
-- Document findings, risks, evidence, and remediation actions
+- Build structured Python programs using functions, conditions, loops, and data structures
+- Integrate applications with REST APIs and JSON data
+- Design command-line workflows for creating, retrieving, updating, and deleting records
+- Validate user input and handle application and network errors
+- Track code changes and maintain documentation with Git and GitHub
+
+### Cybersecurity and Analysis
+
+- Analyze alerts, logs, network traffic, and suspicious authentication activity
+- Assess exposed services and vulnerabilities in authorized lab environments
+- Investigate endpoint, network, identity, and cloud events
+- Organize threat intelligence and map adversary behavior to MITRE ATT&CK
+- Document evidence, risk, impact, and remediation recommendations
+- Apply security controls across systems, networks, cloud services, and user access
 
 ---
 
