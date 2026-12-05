@@ -10,7 +10,7 @@ issues, validate solutions, and document the work so others can understand
 and repeat it.
 
 My current focus includes Windows Server, Active Directory, Group Policy,
-Microsoft 365, endpoint management, AWS, networking, and Python.
+AWS, networking, security operations, and Python.
 
 ---
 
@@ -56,10 +56,9 @@ Microsoft 365, endpoint management, AWS, networking, and Python.
 
 | Area | Technologies |
 |---|---|
-| **Systems** | Windows Server 2025, Windows 11, Linux |
+| **Systems** | Windows Server, Windows 11, Linux |
 | **Administration** | Active Directory, Group Policy, DNS, NTFS and share permissions |
-| **Microsoft Cloud** | Microsoft 365, Microsoft Entra ID, Microsoft Intune |
-| **AWS** | Amazon EC2, Amazon RDS, AWS IAM, Security Groups |
+| **Cloud** | Amazon EC2, Amazon RDS, AWS IAM, Security Groups |
 | **Networking** | TCP/IP, DNS, DHCP, HTTP/HTTPS, SSH, Wireshark |
 | **Security** | Microsoft Sentinel, Nmap, OpenVAS, Cowrie, OpenCTI, MITRE ATT&CK |
 | **Development** | Python, REST APIs, JSON, Git, GitHub |
@@ -68,24 +67,31 @@ Microsoft 365, endpoint management, AWS, networking, and Python.
 
 ## Technical Portfolio
 
-My portfolio documents practical work in system administration, cloud
-deployment, IT troubleshooting, security analysis, and application
-development.
+My portfolio documents practical work in cloud deployment, vulnerability
+assessment, network analysis, security monitoring, and threat intelligence.
 
 ### [Explore My Project Portfolio](https://github.com/matthewchukwuorji/Cybersecurity-Projects)
 
-Current work includes:
+The portfolio currently includes:
 
-- Building and testing a Windows Server 2025 domain environment
-- Managing users, security groups, Group Policy, and shared-folder access
-- Deploying PrestaShop with Amazon EC2 and Amazon RDS
-- Assessing vulnerabilities in an isolated security lab
-- Investigating SSH activity with Cowrie and Wireshark
-- Conducting threat-intelligence analysis with OpenCTI and MITRE ATT&CK
-- Building a Python appointment scheduler that performs API-based CRUD operations
+- **Vulnerability Assessment and Exploitation Lab**  
+  Identify exposed services, assess vulnerabilities, validate selected
+  findings, and document remediation actions.
 
-Each project focuses on the requirement, implementation, troubleshooting,
-validation, evidence, and lessons learned.
+- **PrestaShop Deployment on AWS**  
+  Deploy a web application with Amazon EC2, connect Amazon RDS for MySQL,
+  configure security groups, and troubleshoot database connectivity.
+
+- **Cowrie SSH Honeypot Investigation**  
+  Capture simulated SSH activity, analyze logs and network traffic, correlate
+  evidence, and document the investigation.
+
+- **Cyber Threat Intelligence Assessment**  
+  Research threat activity, organize intelligence in OpenCTI, map adversary
+  behavior to MITRE ATT&CK, and recommend defensive actions.
+
+Each documented project presents the objective, environment, implementation,
+evidence, findings, and lessons learned.
 
 ---
 
@@ -98,8 +104,8 @@ fix, and verify the outcome.
 
 ### Communicate the next action
 
-Translate technical findings into direct instructions for users, classmates,
-and team members.
+Translate technical findings into direct instructions for users and team
+members.
 
 ### Document for reuse
 
@@ -108,8 +114,8 @@ can be reviewed and repeated.
 
 ### Coordinate delivery
 
-Track assigned work, follow up on team contributions, and maintain clear
-submission standards.
+Track assigned work, follow up on deliverables, and maintain clear
+documentation standards.
 
 ### Protect access
 
@@ -123,13 +129,13 @@ controlled access to systems and information.
 - Configured AWS IAM identities, roles, permissions, and access controls
   during cloud and security training
 - Monitored security events, analyzed logs, triaged alerts, and documented
-  investigations during a SOC internship
-- Built a Windows Server 2025 Active Directory environment with users,
-  groups, Group Policy, DNS, shared folders, and a Windows client
-- Maintained confidential digital records and supported administrative
-  requests as a volunteer Ward Clerk
-- Coordinated team contributions, reviewed individual reports, and completed
-  reconnaissance work as an assistant team lead
+  investigations during a security operations internship
+- Supported administrative operations while maintaining accurate and
+  confidential digital records
+- Documented technical projects through structured reports, screenshots,
+  findings, and implementation evidence
+- Applied customer-focused communication to explain technical issues and
+  guide users through required actions
 
 ---
 
@@ -144,10 +150,10 @@ controlled access to systems and information.
 ## Education
 
 **Bachelor of Science in Information Technology**  
-System Administration emphasis, Ensign College
+System Administration Emphasis, Ensign College
 
-Current areas of study include cloud server administration, Windows systems,
-networking, endpoint management, programming, and technical troubleshooting.
+Focused on cloud server administration, Windows systems, networking,
+endpoint management, programming, and technical troubleshooting.
 
 ---
 
