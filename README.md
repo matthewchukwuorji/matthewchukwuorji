@@ -150,10 +150,17 @@ controlled access to systems and information.
 ## Education
 
 **Bachelor of Science in Information Technology**  
-System Administration Emphasis, Ensign College
+**System Administration Emphasis, Ensign College**
 
-Focused on cloud server administration, Windows systems, networking,
-endpoint management, programming, and technical troubleshooting.
+Developing practical expertise across IT support, systems administration,
+cloud infrastructure, programming, networking, and information security.
+
+- Diagnose hardware, operating system, application, and connectivity issues
+- Configure computer hardware, operating systems, and virtual environments
+- Deploy, administer, and troubleshoot cloud-based server environments
+- Build structured programs using functions, conditions, loops, and data
+- Apply core concepts across computing, networking, databases, and security
+- Document technical configurations, findings, and resolutions clearly
 
 ---
 
