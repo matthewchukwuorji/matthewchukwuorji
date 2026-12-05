@@ -1,7 +1,7 @@
 <p align="center">
   <img src="./github-profile-banner.png"
        alt="Matthew Chidiebere Chukwuorji - IT Support, Systems Administration, Cloud, and Cybersecurity"
-       width="100%">
+       width="80%">
 </p>
 
 I build, support, automate, and secure IT environments across on-premises
