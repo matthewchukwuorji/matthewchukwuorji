@@ -1,6 +1,6 @@
 # Matthew Chidiebere Chukwuorji
 
-**Cybersecurity Analyst | SOC Analyst | Cloud Security (AWS) | IT Support**
+**Information Technology | Systems Administration, Cloud & Cybersecurity | Helping Organizations Build Secure and Reliable IT Environments**
 
 Cybersecurity professional with hands-on experience in security monitoring, incident response, cloud security, and IT support. My background combines SOC operations with system administration and user support, enabling me to contribute to both security operations and IT stability.
 
